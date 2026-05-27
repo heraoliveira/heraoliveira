@@ -68,17 +68,6 @@ O projeto possui:
 
 ---
 
-# GitHub Stats
-
-<div align="center">
-
-![Hera's GitHub stats](https://github-readme-stats.vercel.app/api?username=heraoliveira&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=heraoliveira&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400)
-
-</div>
----
-
 # Vamos conversar?
 
 Aberta a oportunidades, colaborações e projetos que envolvam desenvolvimento web, backend, frontend e soluções full stack.
