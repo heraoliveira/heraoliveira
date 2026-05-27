@@ -72,12 +72,11 @@ O projeto possui:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=heraoliveira&show_icons=true&theme=tokyonight&hide_border=true" />
+![Hera's GitHub stats](https://github-readme-stats.vercel.app/api?username=heraoliveira&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400)
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=heraoliveira&layout=compact&theme=tokyonight&hide_border=true" />
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=heraoliveira&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400)
 
 </div>
-
 ---
 
 # Vamos conversar?
