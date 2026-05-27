@@ -1,0 +1,38 @@
+<svg width="900" height="12" viewBox="0 0 900 12" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="heraGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff7ad" />
+      <stop offset="50%" stop-color="#f4d35e" />
+      <stop offset="100%" stop-color="#9d8a44" />
+    </linearGradient>
+
+    <clipPath id="revealBar">
+      <rect y="0" height="12">
+        <animate
+          attributeName="x"
+          values="450;450;0;0;450"
+          keyTimes="0;0.2;0.48;0.72;1"
+          dur="7.5s"
+          repeatCount="indefinite"
+        />
+        <animate
+          attributeName="width"
+          values="0;0;900;900;0"
+          keyTimes="0;0.2;0.48;0.72;1"
+          dur="7.5s"
+          repeatCount="indefinite"
+        />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect
+    x="0"
+    y="4"
+    width="900"
+    height="4"
+    rx="2"
+    fill="url(#heraGradient)"
+    clip-path="url(#revealBar)"
+  />
+</svg>

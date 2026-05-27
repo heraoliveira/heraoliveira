@@ -1,0 +1,35 @@
+<svg width="700" height="60" viewBox="0 0 700 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="reveal">
+      <rect y="0" height="60">
+        <animate
+          attributeName="x"
+          values="350;350;0;0;350"
+          keyTimes="0;0.2;0.48;0.72;1"
+          dur="7.5s"
+          repeatCount="indefinite"
+        />
+        <animate
+          attributeName="width"
+          values="0;0;700;700;0"
+          keyTimes="0;0.2;0.48;0.72;1"
+          dur="7.5s"
+          repeatCount="indefinite"
+        />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <text
+    x="350"
+    y="39"
+    text-anchor="middle"
+    font-family="Inter, Arial, sans-serif"
+    font-size="28"
+    font-weight="600"
+    fill="#FFFFFF"
+    clip-path="url(#reveal)"
+  >
+    Desenvolvedora FullStack
+  </text>
+</svg>
