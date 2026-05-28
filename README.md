@@ -22,36 +22,38 @@
   <strong>Desenvolvedora Full Stack focada em criar aplicações e soluções completas, organizadas e com boas práticas.</strong>
 </p>
 
+<br>
 <div align="center">
   <img src="./assets/barra-hera.svg" width="900" alt="Barra decorativa" />
 </div>
+<br>
 
 <div align="center">
   <table>
     <tr>
       <td align="center" width="150">
-        <img src="https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F4BB.svg" width="54" height="54" alt="Código Limpo" />
+        <img src="./assets/icons/clean-code.svg" width="54" height="54" alt="Código Limpo" />
         <br />
         <strong>Código Limpo</strong>
         <br />
         <sub>Legível e manutenível</sub>
       </td>
       <td align="center" width="150">
-        <img src="https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F680.svg" width="54" height="54" alt="Performance" />
+        <img src="./assets/icons/performance.svg" width="54" height="54" alt="Performance" />
         <br />
         <strong>Performance</strong>
         <br />
         <sub>Eficiente e otimizado</sub>
       </td>
       <td align="center" width="150">
-        <img src="https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F91D.svg" width="54" height="54" alt="Colaboração" />
+        <img src="./assets/icons/collaboration.svg" width="54" height="54" alt="Colaboração" />
         <br />
         <strong>Colaboração</strong>
         <br />
         <sub>Trabalho em equipe</sub>
       </td>
       <td align="center" width="150">
-        <img src="https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F4A1.svg" width="54" height="54" alt="Aprendizado" />
+        <img src="./assets/icons/learning.svg" width="54" height="54" alt="Aprendizado" />
         <br />
         <strong>Aprendizado</strong>
         <br />
