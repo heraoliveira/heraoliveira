@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/fullstack-reveal.svg" alt="Desenvolvedora FullStack" />
+  <img src="./assets/profile-reveal.svg" width="900" height="96" loading="eager" alt="Desenvolvedora FullStack com barra decorativa" />
 </div>
 
 <div align="center">
@@ -22,10 +22,6 @@
   <strong>Desenvolvedora Full Stack focada em criar aplicações e soluções completas, organizadas e com boas práticas.</strong>
 </p>
 
-<br>
-<div align="center">
-  <img src="./assets/barra-hera.svg" width="900" alt="Barra decorativa" />
-</div>
 <br>
 
 <div align="center">
