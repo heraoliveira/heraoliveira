@@ -1,0 +1,50 @@
+<svg width="900" height="96" viewBox="0 0 900 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Desenvolvedora FullStack</title>
+  <desc id="desc">Texto e barra decorativa revelados em sincronia a partir do centro.</desc>
+
+  <defs>
+    <linearGradient id="heraGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff7ad" />
+      <stop offset="50%" stop-color="#f4d35e" />
+      <stop offset="100%" stop-color="#9d8a44" />
+    </linearGradient>
+
+    <clipPath id="centerReveal" clipPathUnits="userSpaceOnUse">
+      <path d="M450 0 L450 0 L450 96 L450 96 Z">
+        <animate
+          id="revealClock"
+          attributeName="d"
+          values="M450 0 L450 0 L450 96 L450 96 Z;M450 0 L450 0 L450 96 L450 96 Z;M0 0 L900 0 L900 96 L0 96 Z;M0 0 L900 0 L900 96 L0 96 Z;M450 0 L450 0 L450 96 L450 96 Z"
+          keyTimes="0;0.2;0.48;0.72;1"
+          dur="7.5s"
+          begin="0s"
+          calcMode="linear"
+          repeatCount="indefinite"
+        />
+      </path>
+    </clipPath>
+  </defs>
+
+  <text
+    x="450"
+    y="39"
+    text-anchor="middle"
+    font-family="Inter, Arial, sans-serif"
+    font-size="28"
+    font-weight="600"
+    fill="#FFFFFF"
+    clip-path="url(#centerReveal)"
+  >
+    Desenvolvedora FullStack
+  </text>
+
+  <rect
+    x="0"
+    y="76"
+    width="900"
+    height="4"
+    rx="2"
+    fill="url(#heraGradient)"
+    clip-path="url(#centerReveal)"
+  />
+</svg>
